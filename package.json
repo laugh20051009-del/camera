@@ -1,0 +1,9 @@
+{
+  "name": "camera",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-static.js",
+    "deploy": "wrangler pages deploy dist --project-name camera"
+  }
+}
